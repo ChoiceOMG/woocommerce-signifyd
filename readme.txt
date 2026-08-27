@@ -2,7 +2,7 @@
 Contributors: jaffray, choiceomg
 Tags: woocommerce, signifyd, fraud, chargebacks, fraud prevention
 Requires at least: 6.0
-Tested up to: 7.0
+Tested up to: 7.1
 Requires PHP: 7.4
 WC requires at least: 6.0
 WC tested up to: 11.0
@@ -69,6 +69,16 @@ Ten filters and actions are available, covering gateway meta mapping, AVS code
 translation, order eligibility, the full case payload, request timeout, and a
 post-update action for custom workflow. The full reference lives in
 `docs/ARCHITECTURE.md` in the source repository.
+
+= Who maintains this =
+
+Choice OMG maintains this plugin. We are a digital marketing and web agency in
+Edmonton, Alberta, and we wrote it because a client's WooCommerce store needed
+Signifyd screening that Signifyd does not ship for WooCommerce. It runs in
+production on that store against the Moneris gateway.
+
+Setup notes and gateway mapping guidance live at
+[Choice OMG](https://choice.marketing/).
 
 == External services ==
 

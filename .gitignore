@@ -39,3 +39,6 @@ dist/
 
 # Build output
 /dist/
+
+# Internal review correspondence: never publish to the GitHub mirror
+docs/review-*.txt
