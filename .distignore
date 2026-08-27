@@ -42,3 +42,7 @@ phpcs.xml.dist
 .distignore
 build.sh
 dist
+
+# Listing artwork for the SVN assets/ directory. That directory sits beside
+# trunk/, never inside the package a user installs.
+svn-assets
