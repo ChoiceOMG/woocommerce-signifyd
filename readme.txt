@@ -6,7 +6,7 @@ Tested up to: 7.1
 Requires PHP: 7.4
 WC requires at least: 6.0
 WC tested up to: 11.0
-Stable tag: 1.2.2
+Stable tag: 1.2.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -183,7 +183,18 @@ declares HPOS compatibility. It works with both legacy post storage and HPOS.
 Purchasing a guarantee is billable on your Signifyd account, so the button asks
 for confirmation before submitting.
 
+== Screenshots ==
+
+1. Signifyd settings tab under WooCommerce > Settings, with API key and screening options.
+2. Signifyd Score metabox on the WooCommerce order screen, showing case score and disposition.
+3. The plugin listed on the WordPress Plugins screen.
+4. Signifyd log entries on the WooCommerce Status > Logs screen.
+
 == Changelog ==
+
+= 1.2.3 =
+* Pointed the Plugin URI at the plugin's page on choice.marketing instead of the GitHub repository.
+* Added listing screenshots.
 
 = 1.2.2 =
 * Renamed the plugin to "Riskloom Fraud Screening for Signifyd" so the name leads with a distinctive term rather than a generic description.
@@ -213,6 +224,9 @@ for confirmation before submitting.
 * Initial internal version
 
 == Upgrade Notice ==
+
+= 1.2.3 =
+Points the Plugin URI at choice.marketing and adds listing screenshots. No functional change; no reconfiguration needed.
 
 = 1.2.2 =
 Renames the plugin. Hooks, options, settings, and the webhook URL are unchanged; no reconfiguration needed.

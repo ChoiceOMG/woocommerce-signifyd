@@ -1,9 +1,9 @@
 <?php
 /**
  * Plugin Name:       Riskloom Fraud Screening for Signifyd
- * Plugin URI:        https://github.com/ChoiceOMG/woocommerce-signifyd
+ * Plugin URI:        https://choice.marketing/tools/riskloom-signifyd/
  * Description:       Fraud screening for WooCommerce via Signifyd. Creates cases server-side, receives decisions by signed webhook, and lets staff close cases or purchase a guarantee from the order screen.
- * Version:           1.2.2
+ * Version:           1.2.3
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            Choice OMG
@@ -22,7 +22,7 @@
 defined( 'ABSPATH' ) || exit;
 
 /** Plugin version, also used to cache-bust the admin CSS and JS. */
-define( 'WC_SIGNIFYD_VERSION', '1.2.2' );
+define( 'WC_SIGNIFYD_VERSION', '1.2.3' );
 
 /** Absolute path to this file, required by the HPOS compatibility declaration. */
 define( 'WC_SIGNIFYD_FILE', __FILE__ );

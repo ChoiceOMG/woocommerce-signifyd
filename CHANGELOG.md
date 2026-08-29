@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.3 (2026-08-28)
+
+- Plugin URI now points at the plugin's page on choice.marketing. Added
+  listing screenshots.
+
 ## 1.2.2 (2026-08-15)
 
 - Renamed the plugin to "Riskloom Fraud Screening for Signifyd", slug
