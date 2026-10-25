@@ -231,7 +231,7 @@ listing, which suppresses installs.
 
    ```bash
    cd ~/dev/wp-pdev && set -a && . ./.env && set +a
-   sudo cp -r ~/dev/woocommerce-signifyd/dist/riskloom-fraud-screening-for-signifyd \
+   sudo cp -r ~/dev/wp/plugins/riskloom/woocommerce-signifyd/dist/riskloom-fraud-screening-for-signifyd \
      wp-content/plugins/
    sudo chown -R 33:33 wp-content/plugins/riskloom-fraud-screening-for-signifyd
 
