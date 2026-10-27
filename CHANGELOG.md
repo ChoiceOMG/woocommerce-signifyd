@@ -113,7 +113,7 @@
   on what may appear in a log message.
 - Added file headers and inline commentary to `assets/js/admin.js` and
   `assets/css/admin.css`. No behavior change.
-- Added `docs/ARCHITECTURE.md`, `CONTRIBUTING.md`, and `AGENTS.md`.
+- Added `docs/ARCHITECTURE.md`, `CONTRIBUTING.md`, and `CLAUDE.md`.
 
 ## 1.1.0
 

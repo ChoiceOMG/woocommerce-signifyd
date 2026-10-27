@@ -74,7 +74,7 @@ see [CONTRIBUTING.md](../CONTRIBUTING.md).
   filtering (`WooCommerce > Status > Logs`, source `signifyd`) stays
   consistent. Deliberately never writes its own files and never receives full
   request or response bodies (see the "Hard rules" section of
-  [AGENTS.md](../AGENTS.md)).
+  [CLAUDE.md](../CLAUDE.md)).
 
 - **`assets/js/admin.js`**: One delegated click handler for `.wc-signifyd-action`
   buttons. Reads the action name, case id, and nonce off `data-*` attributes,

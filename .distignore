@@ -22,7 +22,7 @@
 # Agent and session tooling
 .remember
 .claude
-AGENTS.md
+CLAUDE.md
 
 # Contributor documentation. Lives in the repo, not in the shipped plugin:
 # WordPress.org renders readme.txt, and Plugin Check flags unexpected

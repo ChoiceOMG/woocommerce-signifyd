@@ -42,3 +42,6 @@ dist/
 
 # Internal review correspondence: never publish to the GitHub mirror
 docs/review-*.txt
+
+# Listing artwork staged for the SVN assets/ dir (lives beside trunk/, never ships in the package)
+svn-assets/

@@ -2,7 +2,7 @@
 
 This plugin has no build step, no Composer dependencies, and no npm packages,
 and contributions are expected to keep it that way. Read the hard rules in
-[AGENTS.md](AGENTS.md) before making any structural change.
+[CLAUDE.md](CLAUDE.md) before making any structural change.
 
 ## Local development setup
 

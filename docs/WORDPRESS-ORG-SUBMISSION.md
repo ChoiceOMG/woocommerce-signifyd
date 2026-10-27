@@ -219,7 +219,7 @@ listing, which suppresses installs.
    different file. Confirm the result with `grep -c '^#: dist/'`, which must
    return zero.
 4. Confirm the hook reference table in `docs/ARCHITECTURE.md` still matches
-   the code (see `AGENTS.md` for why this matters).
+   the code (see `CLAUDE.md` for why this matters).
 5. Run `./build.sh`, then Plugin Check against the built package rather than
    the repository tree. The tree contains development files that fail the
    check by design.
