@@ -197,7 +197,12 @@ rather than inside it, and never reaches an installed site.
 
 **A `Tested up to` refresh each WordPress release.** A plugin more than two
 major versions behind gets a "may no longer be maintained" notice on its
-listing, which suppresses installs.
+listing, which suppresses installs. The refresh needs no new version:
+WordPress.org reads the header from the stable tag's readme. Run Plugin Check
+and a smoke test of the built package on the new WordPress (with current
+WooCommerce), commit the line in git, then commit the same `readme.txt` to SVN
+`trunk/` and `tags/<stable>/` from a sparse checkout, so all three copies stay
+byte-identical. Done for 7.2 on 2026-12-10 (r3860465).
 
 ## Release checklist for future versions
 
