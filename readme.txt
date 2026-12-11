@@ -14,7 +14,7 @@ Fraud screening for WooCommerce with Signifyd. Creates cases automatically, rece
 
 == Description ==
 
-Signifyd has no official WooCommerce integration. It ships supported plugins for Magento 2, Salesforce Commerce Cloud, and BigCommerce, leaving WooCommerce stores to build their own. This plugin is that integration, written directly against Signifyd's REST API using WordPress's own HTTP client.
+Riskloom is an independent, open-source integration between WooCommerce and Signifyd that installs from the WordPress.org plugin directory. Signifyd did not build or review it. It is written directly against Signifyd's REST API using the WordPress HTTP API.
 
 When an eligible order is paid, the plugin builds a case from the order and submits it to Signifyd for screening. Signifyd returns its risk score and guarantee decision over a signed webhook, which the plugin verifies and stores on the order. Staff get a compact panel on the order screen showing the score and disposition, with buttons to refresh the case, dismiss it, or purchase Signifyd's financial guarantee.
 

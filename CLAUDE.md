@@ -10,9 +10,11 @@ when an eligible order is paid, receives the fraud decision back over a signed
 webhook, and gives store staff a metabox on the order screen to view a case,
 refresh it, close it, or purchase a financial guarantee. It targets Signifyd's
 V2 Cases API specifically, built on `wp_remote_request()` with no bundled SDK
-and no vendor dependencies, because there is no official Signifyd plugin for
-WooCommerce and the 78MB Signifyd PHP SDK this plugin used to bundle was
-unnecessary weight for the handful of endpoints it actually calls.
+and no vendor dependencies, because the 78MB Signifyd PHP SDK this plugin used
+to bundle was unnecessary weight for the handful of endpoints it actually calls.
+It is an independent integration: Signifyd did not build or review it, and an
+agency partner (Absolute Web) offers a separate WooCommerce connector, so no
+listing or README text may claim that no other integration exists.
 
 ## File layout
 

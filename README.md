@@ -5,10 +5,9 @@ server-side after payment, receives the decision back over a signed webhook, and
 staff a small metabox on the order screen to view the case, refresh it, close it, or
 purchase a guarantee.
 
-There is no official Signifyd plugin for WooCommerce (Signifyd ships official
-integrations for Magento 2, Salesforce Commerce Cloud, and BigCommerce, but not
-WooCommerce). This plugin fills that gap directly against Signifyd's REST API using
-WordPress's own HTTP client, with no bundled SDK and no vendor dependencies.
+Riskloom is an independent, open-source integration; Signifyd did not build or review
+it. It works directly against Signifyd's REST API using the WordPress HTTP API,
+with no bundled SDK and no vendor dependencies.
 
 ## What it targets
 
